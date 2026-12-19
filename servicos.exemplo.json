@@ -1,0 +1,18 @@
+{
+  "servicos": [
+    {
+      "nome": "site",
+      "url": "https://exemplo.pt",
+      "codigo_esperado": 200,
+      "timeout_s": 10
+    },
+    {
+      "nome": "api",
+      "url": "https://api.exemplo.pt/saude",
+      "codigo_esperado": 200,
+      "texto_esperado": "\"ok\"",
+      "latencia_max_ms": 1500,
+      "timeout_s": 5
+    }
+  ]
+}
